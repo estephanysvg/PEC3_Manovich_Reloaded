@@ -15,6 +15,8 @@ Para este trabajo he elegido dos casos que me parecen buenos ejemplos para enten
 Cuando queremos comprar un mueble, muchas veces cuesta imaginarse cómo quedaría en casa.
 Podemos mirar fotos, medir el espacio o intentar hacerse una idea de la distribución, pero el resultado siempre es algo incierto. Con IKEA Kreativ podemos probar distintas opciones directamente sobre una imagen de nuestra habitación, añadiendo muebles virtuales y cambiándolos de sitio para ver cómo encajan. Así nos hacemos una idea más realista de cómo quedaría antes de comprar nada.
 
+La herramienta permite utilizar una fotografía de una habitación y añadir muebles en 3D del catálogo de IKEA. También ofrece la posibilidad de borrar digitalmente elementos que aparecen en la imagen, como un sofá. Otra opción es utilizar espacios preparados por IKEA, así se pueden probar diferentes distribuciones. De esta manera, se pueden sustituir muebles, cambiarlos de sitio y guardar los diseños que creamos.
+
 ### Caso 2: Thermomix
 
 Cocinar es una actividad que normalmente aprendemos a través de recetas o de otras personas. De forma tradicional para preparar un plato tenemos que leer instrucciones, calcular cantidades y controlar tiempos de cocción. Con Thermomix esta forma de cocinar ha cambiado. Ahora se pueden consultar esas recetas de forma digital y seguirlas mediante la pantalla de la Thermomix. 
