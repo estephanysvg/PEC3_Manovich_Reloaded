@@ -40,7 +40,10 @@ También podemos observar cómo intervienen los parámetros del software. En IKE
 | Parámetros | Permiten cambiar la posición y orientación de los objetos. |
 | Interacción | Podemos mover, quitar y sustituir muebles. |
 
+
 ![Comparación de una habitación antes y después del diseño](imagenes/ikea-kreativ-antes-despues.jpeg)
+
+*Figura 2. Ejemplo de una habitación antes y después de modificar su distribución. Fuente: IKEA.*
 
 Otra idea que podemos relacionar con Manovich es el uso del **espacio tridimensional como lugar de creación**. La habitación deja de ser solamente una fotografía que observamos y se convierte en un entorno donde podemos probar ideas. Ya no necesitamos imaginar todas las posibilidades: podemos experimentar con ellas directamente en la pantalla.
 
