@@ -21,6 +21,8 @@ Para este trabajo he elegido dos casos diferentes que me parecen buenos ejemplos
 Cuando queremos comprar un mueble, muchas veces cuesta imaginarse cómo quedaría en casa.
 Podemos mirar fotos, medir el espacio o intentar hacerse una idea de la distribución, pero el resultado siempre es algo incierto. Con IKEA Kreativ podemos probar distintas opciones directamente sobre una imagen de nuestra habitación, añadiendo muebles virtuales y cambiándolos de sitio para ver cómo encajan. Así nos hacemos una idea más realista de cómo quedaría antes de comprar nada.
 
+![Ejemplo de una habitación diseñada con IKEA Kreativ](imagenes/ikea-kreativ-habitacion.jpg)
+
 La herramienta permite utilizar una fotografía de una habitación y añadir muebles en 3D del catálogo de IKEA. También ofrece la posibilidad de borrar digitalmente elementos que aparecen en la imagen, como un sofá. Otra opción es utilizar espacios preparados por IKEA, así se pueden probar diferentes distribuciones. De esta manera, se pueden sustituir muebles, cambiarlos de sitio y guardar los diseños que creamos.
 
 Este caso está directamente relacionado con el capítulo 3 de El Software toma el mando, donde Lev Manovich explica la diferencia entre juntar varios medios y combinarlos "de verdad". IKEA Kreativ no consiste solamente en mostrar fotografías de muebles y habitaciones. Lo interesante es que une la fotografia de un espacio real con modelos digitales y herramientas que permiten modificarlo. Todos estos elementos funcionan juntos y crean una experiencia diferente a la de mirar un catálogo.
