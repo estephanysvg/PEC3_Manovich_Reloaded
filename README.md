@@ -6,6 +6,15 @@
 
 ---
 
+- [Planteamiento](#planteamiento)
+- [Caso 1: IKEA Kreativ](#caso-1-ikea-kreativ)
+- [Caso 2: Thermomix y Cookidoo](#caso-2-thermomix-y-cookidoo)
+- [Conclusión](#conclusión)
+- [Bibliografía y recursos](#bibliografía-y-recursos)
+- [Licencia](#licencia)
+
+---
+
 ### Planteamiento
 
 En *El software toma el mando*, Lev Manovich explica cómo el desarrollo de software ha cambiado nuestra forma de relacionarnos con los medios. Hoy en día, los ordenadores permiten combinar diferentes formatos y herramientas, creando nuevas posibilidades. De aquí surge el concepto de **hibridación**, que consiste en mezclar distintos medios y técnicas para conseguir nuevas experiencias y formas de interacción.
@@ -55,6 +64,8 @@ Por todo ello, considero que IKEA Kreativ es un buen ejemplo de hibridación. Co
 
 ## Caso 2: Thermomix
 
+[Visitar Cookidoo](https://cookidoo.es/) | [Información sobre Cookidoo y Thermomix](https://www.vorwerk.com/es/es/ayuda/thermomix/preguntas-frecuentes/cookidoo)
+
 Cocinar es una actividad que normalmente aprendemos a través de recetas o de otras personas. De forma tradicional para preparar un plato tenemos que leer instrucciones, calcular cantidades y controlar tiempos de cocción. Con Thermomix esta forma de cocinar ha cambiado. Ahora se pueden consultar esas recetas de forma digital y seguirlas mediante la pantalla de la Thermomix. 
 
 Cookidoo es la plataforma oficial de recetas de Thermomix. Permite buscar platos, guardar recetas, organizar menús y preparar listas de la compra. Además, juntas, podemos utilizar la función de cocina guiada. La pantalla muestra los pasos de la receta, tiempo, temperatura y más datos, en cada paso. También se pueden crear recetas propias y modificar recetas de otros, aunque se queden guardadas en tus propias recetas.
@@ -77,7 +88,7 @@ Después de analizar los dos ejemplos, podemos ver que la hibridación está pre
 
 IKEA Kreativ y Thermomix son otros dos ejemplos de cómo ocurre esto en la actualidad. Aunque tienen funciones muy distintas, ambos muestran cómo el software puede combinar diferentes elementos y cambiar la forma en que realizamos determinadas actividades.
 
-| | **IKEA Kreativ** | **Thermomix y Cookidoo** |
+| | **IKEA Kreativ** | **Thermomix** |
 |---|---|---|
 | **Medios que combina** | Fotografía, modelos 3D y diseño. | Recetas, instrucciones digitales y controles del electrodoméstico. |
 | **Qué podemos hacer** | Probar muebles y distribuciones en una habitación. | Seguir recetas paso a paso y organizar nuestras preparaciones. |
