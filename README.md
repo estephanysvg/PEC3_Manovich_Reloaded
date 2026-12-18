@@ -34,19 +34,19 @@ Podemos mirar fotos, medir el espacio o intentar hacerse una idea de la distribu
 
 *Figura 1. Diseño de una habitación con muebles virtuales mediante IKEA Kreativ. Fuente: IKEA.*
 
-La herramienta permite utilizar una fotografía de una habitación y añadir muebles en 3D del catálogo de IKEA. También ofrece la posibilidad de borrar digitalmente elementos que aparecen en la imagen, como un sofá. Otra opción es utilizar espacios preparados por IKEA, así se pueden probar diferentes distribuciones. De esta manera, se pueden sustituir muebles, cambiarlos de sitio y guardar los diseños que creamos. [IKEA explica estas funciones en su página oficial](https://www.ikea.com/es/es/customer-service/knowledge/articles/cdec354g-edc2-4gf9-gcb3-c90bb9g761b7.html).
+La herramienta permite utilizar una fotografía de una habitación y añadir muebles en 3D del catálogo de IKEA. También ofrece la posibilidad de borrar digitalmente elementos que aparecen en la imagen, como un sofá. Otra opción es utilizar espacios preparados por IKEA, así se pueden probar diferentes distribuciones. De esta manera, se pueden sustituir muebles, cambiarlos de sitio y guardar los diseños que creemos. [IKEA explica estas funciones en su página oficial](https://www.ikea.com/es/es/customer-service/knowledge/articles/cdec354g-edc2-4gf9-gcb3-c90bb9g761b7.html).
 
 Lo interesante de este ejemplo es que no consiste solamente en mostrar fotografías de muebles y habitaciones. IKEA Kreativ combina la fotografía de un espacio real con modelos digitales en 3D, un catálogo de productos y herramientas que permiten modificar el diseño. Todos estos elementos funcionan juntos y crean una experiencia diferente a la de mirar un catálogo normal.
 
 Esto se relaciona con la **hibridación** que explica Manovich. En este caso, la fotografía, el diseño de interiores y los modelos tridimensionales no aparecen como elementos independientes, sino que se integran. La imagen de nuestra habitación se convierte en un espacio sobre el que podemos trabajar, mientras que los muebles digitales parecen formar parte de ese entorno.
 
-También podemos observar cómo intervienen los parámetros del software. En IKEA Kreativ podemos cambiar la posición, la orientación y el tamaño de los elementos que aparecen en el diseño Cada cambio modifica el resultado que vemos en pantalla. El programa utiliza estos datos para mostrar como quedaría la habitación con los muebles que hemos elegido.
+También podemos observar cómo intervienen los parámetros del software. En IKEA Kreativ podemos cambiar la posición, la orientación y el tamaño de los elementos que aparecen en el diseño. Cada cambio modifica el resultado que vemos en pantalla. El programa utiliza estos datos para mostrar como quedaría la habitación con los muebles que hemos elegido.
 
 ![Comparación de una habitación antes y después del diseño](imagenes/ikea-kreativ-antes-despues.jpeg)
 
 *Figura 2. Ejemplo de una habitación antes y después de modificar su distribución. Fuente: IKEA.*
 
-Otra idea que podemos relacionar con Manovich es el uso del **espacio tridimensional como lugar de creación**. La habitación deja de ser solamente una fotografía que observamos y se convierte en un entorno donde podemos probar ideas. Ya no necesitamos imaginar todas las posibilidades: podemos experimentar con ellas directamente en la pantalla.
+Otra idea que podemos relacionar con Manovich es el uso del **espacio tridimensional como lugar de creación**. La habitación deja de ser solamente una fotografía que observamos y se convierte en un entorno donde podemos probar ideas. Ya no necesitamos imaginar todas las posibilidades, podemos experimentar con ellas directamente en la pantalla.
 
 En mi opinión, lo más útil de IKEA Kreativ es que permite tomar decisiones con más información antes de comprar. Un mueble puede parecernos perfecto en una tienda, pero quizá no encaje con el espacio o con el resto de la decoración. Poder probar diferentes opciones ayuda a reducir esa incertidumbre.
 
@@ -68,17 +68,17 @@ Por todo ello, considero que IKEA Kreativ es un buen ejemplo de hibridación. Co
 
 Cocinar es una actividad que normalmente aprendemos a través de recetas o de otras personas. De forma tradicional para preparar un plato tenemos que leer instrucciones, calcular cantidades y controlar tiempos de cocción. Con Thermomix esta forma de cocinar ha cambiado. Ahora se pueden consultar esas recetas de forma digital y seguirlas mediante la pantalla de la Thermomix. 
 
-Cookidoo es la plataforma oficial de recetas de Thermomix. Permite buscar platos, guardar recetas, organizar menús y preparar listas de la compra. Además, juntas, podemos utilizar la función de cocina guiada. La pantalla muestra los pasos de la receta, tiempo, temperatura y más datos, en cada paso. También se pueden crear recetas propias y modificar recetas de otros, aunque se queden guardadas en tus propias recetas.
+Cookidoo es la plataforma oficial de recetas de Thermomix. Permite buscar platos, guardar recetas, organizar menús y preparar listas de la compra. Además, juntas, podemos utilizar la función de cocina guiada. La pantalla muestra los pasos de la receta y nos indica qué tenemos que hacer en cada momento. También aparecen datos como el tiempo, la temperatura y la velocidad. También se pueden crear recetas propias y modificar recetas de otros, aunque se queden guardadas en tus propias recetas.
 
-Lo interesante de este ejemplo es que no se trata solamente de tener recetas en una pantalla. Se combinan varias cosas que antes utilizábamos de forma separada: las recetas, las intrucciones, los electrodomésticos, cortar alimentos, los controles para ajustar el tiempo y la temperatura. Todo funciona de manera conectada para ayudarnos durante la preparación.
+Lo interesante de este ejemplo es que no se trata solamente de tener recetas en una pantalla. Se combinan varias cosas que antes utilizábamos de forma separada: las recetas, las instrucciones, los electrodomésticos, cortar alimentos, los controles para ajustar el tiempo y la temperatura. Todo funciona de manera conectada para ayudarnos durante la preparación.
 
-Esta idea se relaciona con el capítulo 3 de El software toma el mando. Manovich explica que la hibridacióna más allá de reunir diferentes medios (te has repetido con el otro caso). En este caso, la receta digital y el funcionamiento de Thermomix se integran para crear una forma distinta de cocinar. No tenemos que estar consultando una receta a papel por ejemplo, porque las instrucciones aparecen en el propio aparato y nos van indicando qué hacer y qué hace.
+En este caso, la receta digital y el funcionamiento de Thermomix se integran para crear una forma distinta de cocinar. No tenemos que estar consultando una receta a papel por ejemplo, porque las instrucciones aparecen en el propio aparato y nos van indicando qué hacer y qué hace.
 
-Respecto al capítulo 4, donde habla sobre cómo funciona el software a través de estructuras de datos e intrucciones y parámetros. Cocinando con Thermomix encontramos pasos ordenados y valores que ayudan a controlar la preparacción.
+También podemos relacionarlo con los parámetros que utiliza el software. En la Thermomix aparecen valores como el tiempo, la temperatura o la velocidad, que podemos ajustar según lo que necesite cada receta. Por ejemplo, no es lo mismo calentar una salsa que amasar. Estos valores ayudan a controlar cómo funciona la máquina durante cada paso.
 
-Sobre el capítulo 5. Una receta se combina con herramientas digitales que permiten buscar, guardar, organizar y modificar la información. Ya no dependemos únicamnete de un libro de cocina. Podemos tener muchas recetas en una misma plataforma. Además de crear nuestras propias recetas, estas se pueden guardar para volver a utilizarlas.
+Por otra parte, Cookidoo cambia la forma en que utilizamos las recetas. Ya no dependemos únicamente de los libros de cocina o de las recetas en papel, porque podemos tenerlas reunidas en una misma plataforma. Podemos buscarlas, guardarlas, organizarlas y adaptarlas a nuestros gustos. Esto nos permite trabajar con las recetas de una forma más flexible y crear nuestra propia colección.
 
-Por eso, Thermimix me parece buen ejemplo de hibridación porque combina la cocina tradicional con el software, las recetas digitales y la interacción con un electrodoméstico. La receta deja de  ser solamente un texto que leemos y se convierte en una guía que nos acompaña mientras cocinamos.
+Por eso, Thermomix y Cookidoo me parecen un buen ejemplo de cómo el software puede transformar una actividad cotidiana. La tecnología no sustituye el hecho de cocinar, pero sí cambia la manera en que consultamos las recetas, seguimos las instrucciones y organizamos todo el proceso.
 
 | Concepto de Manovich | ¿Qué significa? | Relación con Thermomix y Cookidoo |
 |---|---|---|
@@ -109,7 +109,7 @@ IKEA Kreativ y Thermomix son otros dos ejemplos de cómo ocurre esto en la actua
 
 - Manovich, L. (2013). *El software toma el mando*.
 - IKEA. (s. f.). [¿Qué es y cómo funciona IKEA Kreativ?](https://www.ikea.com/es/es/customer-service/knowledge/articles/cdec354g-edc2-4gf9-gcb3-c90bb9g761b7.html).
-- Vorwerk. (s. f.). [Cookidoo: preguntas frecuentes sobre la plataforma oficial de recetas Thermomix]().
+- Vorwerk. (s. f.). [Cookidoo: preguntas frecuentes sobre la plataforma oficial de recetas Thermomix](https://www.vorwerk.com/es/es/ayuda/thermomix/preguntas-frecuentes/cookidoo).
 - Cookidoo. (s. f.). [Plataforma digital de recetas](https://cookidoo.es/foundation/es-ES/explore).
 
 ## Licencia
