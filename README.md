@@ -1,6 +1,5 @@
 # PEC3: Visionando el futuro con las gafas de Manovich
 
-
 **Autor:** Orly-Estephany Vázquez Sierra
 
 **Fecha:** 10/12/2026
@@ -16,6 +15,8 @@ Para este trabajo he elegido dos casos diferentes que me parecen buenos ejemplos
 ---
 
 ## Caso 1: IKEA Kreativ
+
+[Visitar IKEA Kreativ](https://www.ikea.com/es/es/customer-service/knowledge/articles/cdec354g-edc2-4gf9-gcb3-c90bb9g761b7.html)
 
 Cuando queremos comprar un mueble, muchas veces cuesta imaginarse cómo quedaría en casa.
 Podemos mirar fotos, medir el espacio o intentar hacerse una idea de la distribución, pero el resultado siempre es algo incierto. Con IKEA Kreativ podemos probar distintas opciones directamente sobre una imagen de nuestra habitación, añadiendo muebles virtuales y cambiándolos de sitio para ver cómo encajan. Así nos hacemos una idea más realista de cómo quedaría antes de comprar nada.
