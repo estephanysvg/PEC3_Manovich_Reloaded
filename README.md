@@ -23,13 +23,30 @@ Podemos mirar fotos, medir el espacio o intentar hacerse una idea de la distribu
 
 ![Ejemplo de una habitación diseñada con IKEA Kreativ](imagenes/ikea-kreativ-habitacion.avif)
 
-La herramienta permite utilizar una fotografía de una habitación y añadir muebles en 3D del catálogo de IKEA. También ofrece la posibilidad de borrar digitalmente elementos que aparecen en la imagen, como un sofá. Otra opción es utilizar espacios preparados por IKEA, así se pueden probar diferentes distribuciones. De esta manera, se pueden sustituir muebles, cambiarlos de sitio y guardar los diseños que creamos.
+*Figura 1. Diseño de una habitación con muebles virtuales mediante IKEA Kreativ. Fuente: IKEA.*
 
-Este caso está directamente relacionado con el capítulo 3 de El Software toma el mando, donde Lev Manovich explica la diferencia entre juntar varios medios y combinarlos "de verdad". IKEA Kreativ no consiste solamente en mostrar fotografías de muebles y habitaciones. Lo interesante es que une la fotografia de un espacio real con modelos digitales y herramientas que permiten modificarlo. Todos estos elementos funcionan juntos y crean una experiencia diferente a la de mirar un catálogo.
+La herramienta permite utilizar una fotografía de una habitación y añadir muebles en 3D del catálogo de IKEA. También ofrece la posibilidad de borrar digitalmente elementos que aparecen en la imagen, como un sofá. Otra opción es utilizar espacios preparados por IKEA, así se pueden probar diferentes distribuciones. De esta manera, se pueden sustituir muebles, cambiarlos de sitio y guardar los diseños que creamos. [IKEA explica estas funciones en su página oficial](https://www.ikea.com/es/es/customer-service/knowledge/articles/cdec354g-edc2-4gf9-gcb3-c90bb9g761b7.html).
 
-También se relaciona con el capítulo 4, que trata sobre el funcionamiento del softeare y el uso deparámetros. En IKEA Kreativ podemos cambiar la posición, la orientación y el tamaño de los elementos que aparecen en el diseño Cada cambio modifica el resultado que vemos en pantalla. El programa utiliza estos datos para mostrar como quedaría la habitación con los muebles que hemos elegido.
+Lo interesante de este ejemplo es que no consiste solamente en mostrar fotografías de muebles y habitaciones. IKEA Kreativ combina la fotografía de un espacio real con modelos digitales en 3D, un catálogo de productos y herramientas que permiten modificar el diseño. Todos estos elementos funcionan juntos y crean una experiencia diferente a la de mirar un catálogo normal.
 
-Por otro lado, el capítulo 5 
+Esto se relaciona con la **hibridación** que explica Manovich. En este caso, la fotografía, el diseño de interiores y los modelos tridimensionales no aparecen como elementos independientes, sino que se integran. La imagen de nuestra habitación se convierte en un espacio sobre el que podemos trabajar, mientras que los muebles digitales parecen formar parte de ese entorno.
+
+También podemos observar cómo intervienen los parámetros del software. En IKEA Kreativ podemos cambiar la posición, la orientación y el tamaño de los elementos que aparecen en el diseño Cada cambio modifica el resultado que vemos en pantalla. El programa utiliza estos datos para mostrar como quedaría la habitación con los muebles que hemos elegido.
+
+| Elemento | Cómo aparece en IKEA Kreativ |
+|---|---|
+| Fotografía | Representa nuestra habitación. |
+| Modelos 3D | Añaden muebles digitales. |
+| Parámetros | Permiten cambiar la posición y orientación de los objetos. |
+| Interacción | Podemos mover, quitar y sustituir muebles. |
+
+![Comparación de una habitación antes y después del diseño](imagenes/ikea-kreativ-antes-despues.jpeg)
+
+Otra idea que podemos relacionar con Manovich es el uso del **espacio tridimensional como lugar de creación**. La habitación deja de ser solamente una fotografía que observamos y se convierte en un entorno donde podemos probar ideas. Ya no necesitamos imaginar todas las posibilidades: podemos experimentar con ellas directamente en la pantalla.
+
+En mi opinión, lo más útil de IKEA Kreativ es que permite tomar decisiones con más información antes de comprar. Un mueble puede parecernos perfecto en una tienda, pero quizá no encaje con el espacio o con el resto de la decoración. Poder probar diferentes opciones ayuda a reducir esa incertidumbre.
+
+Por todo ello, considero que IKEA Kreativ es un buen ejemplo de hibridación. Combina fotografía, diseño de interiores, modelos 3D e interacción digital para crear una herramienta que transforma la manera de planificar un espacio. 
 
 ---
 
