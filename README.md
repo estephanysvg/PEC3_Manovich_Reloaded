@@ -42,14 +42,6 @@ Esto se relaciona con la **hibridación** que explica Manovich. En este caso, la
 
 También podemos observar cómo intervienen los parámetros del software. En IKEA Kreativ podemos cambiar la posición, la orientación y el tamaño de los elementos que aparecen en el diseño Cada cambio modifica el resultado que vemos en pantalla. El programa utiliza estos datos para mostrar como quedaría la habitación con los muebles que hemos elegido.
 
-| Elemento | Cómo aparece en IKEA Kreativ |
-|---|---|
-| Fotografía | Representa nuestra habitación. |
-| Modelos 3D | Añaden muebles digitales. |
-| Parámetros | Permiten cambiar la posición y orientación de los objetos. |
-| Interacción | Podemos mover, quitar y sustituir muebles. |
-
-
 ![Comparación de una habitación antes y después del diseño](imagenes/ikea-kreativ-antes-despues.jpeg)
 
 *Figura 2. Ejemplo de una habitación antes y después de modificar su distribución. Fuente: IKEA.*
@@ -59,6 +51,14 @@ Otra idea que podemos relacionar con Manovich es el uso del **espacio tridimensi
 En mi opinión, lo más útil de IKEA Kreativ es que permite tomar decisiones con más información antes de comprar. Un mueble puede parecernos perfecto en una tienda, pero quizá no encaje con el espacio o con el resto de la decoración. Poder probar diferentes opciones ayuda a reducir esa incertidumbre.
 
 Por todo ello, considero que IKEA Kreativ es un buen ejemplo de hibridación. Combina fotografía, diseño de interiores, modelos 3D e interacción digital para crear una herramienta que transforma la manera de planificar un espacio. 
+
+| Concepto de Manovich | ¿Qué significa? | Relación con IKEA Kreativ |
+|---|---|---|
+| **Hibridación de medios** | Diferentes medios y técnicas se combinan y funcionan juntos, creando una experiencia nueva. | Une fotografías de habitaciones, modelos 3D de muebles y herramientas de diseño para poder decorar un espacio de forma virtual. |
+| **Metamedio** | El ordenador funciona como un medio que reúne y permite utilizar otros medios y técnicas. | IKEA Kreativ reúne fotografía, diseño de interiores y visualización 3D en una misma herramienta digital. |
+| **Algoritmos y estructuras de datos** | El software utiliza información organizada y operaciones para crear, modificar o mostrar contenidos. | Trabaja con imágenes, modelos de muebles y datos sobre sus características para permitir que los objetos se incorporen al diseño. |
+| **Espacio 3D como plataforma de diseño** | El espacio tridimensional se utiliza como entorno para crear y combinar diferentes elementos. | La habitación se convierte en un espacio virtual donde podemos colocar muebles, cambiar su distribución y probar distintos diseños. |
+| **Parámetros y comandos** | Son opciones y valores que permiten modificar el contenido mediante el software. | Podemos cambiar la posición, orientación y tamaño de los muebles para conseguir diferentes resultados. |
 
 ---
 
@@ -79,6 +79,15 @@ Respecto al capítulo 4, donde habla sobre cómo funciona el software a través 
 Sobre el capítulo 5. Una receta se combina con herramientas digitales que permiten buscar, guardar, organizar y modificar la información. Ya no dependemos únicamnete de un libro de cocina. Podemos tener muchas recetas en una misma plataforma. Además de crear nuestras propias recetas, estas se pueden guardar para volver a utilizarlas.
 
 Por eso, Thermimix me parece buen ejemplo de hibridación porque combina la cocina tradicional con el software, las recetas digitales y la interacción con un electrodoméstico. La receta deja de  ser solamente un texto que leemos y se convierte en una guía que nos acompaña mientras cocinamos.
+
+| Concepto de Manovich | ¿Qué significa? | Relación con Thermomix y Cookidoo |
+|---|---|---|
+| **Hibridación de medios** | Diferentes medios y técnicas se integran para crear una experiencia que va más allá de utilizarlos por separado. | Combina recetas digitales, instrucciones paso a paso, pantalla y controles del electrodoméstico con la actividad física de cocinar. |
+| **Metamedio** | El ordenador y el software permiten reunir diferentes medios y herramientas en un mismo entorno. | Cookidoo reúne recetas, fotografías, información sobre ingredientes, búsqueda y organización de contenidos en una plataforma digital. |
+| **Algoritmos y estructuras de datos** | El software organiza la información y utiliza instrucciones para realizar diferentes operaciones. | Las recetas contienen ingredientes, cantidades y pasos ordenados que el sistema utiliza para guiar la preparación. |
+| **Parámetros y comandos** | Permiten controlar y modificar el funcionamiento de una herramienta mediante valores y órdenes. | La cocina guiada utiliza valores como el tiempo, la temperatura y la velocidad para controlar distintas fases de la receta. |
+| **Remezcla profunda** | Consiste en combinar técnicas de diferentes medios, no solamente juntar sus contenidos. | Podemos relacionarla con la integración de técnicas de búsqueda, organización y edición digital de recetas con las instrucciones de cocina. |
+| **Forma variable** | Los contenidos digitales pueden modificarse y adoptar diferentes formas según las herramientas y operaciones disponibles. | Las recetas se pueden adaptar, modificar y guardar como versiones propias en la plataforma. |
 
 ---
 
