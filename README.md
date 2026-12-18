@@ -62,7 +62,7 @@ Por todo ello, considero que IKEA Kreativ es un buen ejemplo de hibridación. Co
 
 ---
 
-## Caso 2: Thermomix
+## Caso 2: Thermomix y Cookidoo
 
 [Visitar Cookidoo](https://cookidoo.es/) | [Información sobre Cookidoo y Thermomix](https://www.vorwerk.com/es/es/ayuda/thermomix/preguntas-frecuentes/cookidoo)
 
