@@ -1,6 +1,7 @@
 # PEC3: Visionando el futuro con las gafas de Manovich
 
 **Autor:** Orly-Estephany Vázquez Sierra
+
 **Fecha:** 10/12/2026
 
 ---
