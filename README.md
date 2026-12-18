@@ -70,6 +70,8 @@ Cocinar es una actividad que normalmente aprendemos a través de recetas o de ot
 
 ![Cocina guiada de Thermomix](imagenes/thermomix-cocina-guiada.jpeg)
 
+*Figura 3. Pantalla de Thermomix durante una receta guiada. Fuente: Vorwerk.*
+
 Cookidoo es la plataforma oficial de recetas de Thermomix. Permite buscar platos, guardar recetas, organizar menús y preparar listas de la compra. Además, juntas, podemos utilizar la función de cocina guiada. La pantalla muestra los pasos de la receta y nos indica qué tenemos que hacer en cada momento. También aparecen datos como el tiempo, la temperatura y la velocidad. También se pueden crear recetas propias y modificar recetas de otros, aunque se queden guardadas en tus propias recetas.
 
 Lo interesante de este ejemplo es que no se trata solamente de tener recetas en una pantalla. Se combinan varias cosas que antes utilizábamos de forma separada: las recetas, las instrucciones, los electrodomésticos, cortar alimentos, los controles para ajustar el tiempo y la temperatura. Todo funciona de manera conectada para ayudarnos durante la preparación.
@@ -79,6 +81,10 @@ En este caso, la receta digital y el funcionamiento de Thermomix se integran par
 También podemos relacionarlo con los parámetros que utiliza el software. En la Thermomix aparecen valores como el tiempo, la temperatura o la velocidad, que podemos ajustar según lo que necesite cada receta. Por ejemplo, no es lo mismo calentar una salsa que amasar. Estos valores ayudan a controlar cómo funciona la máquina durante cada paso.
 
 Por otra parte, Cookidoo cambia la forma en que utilizamos las recetas. Ya no dependemos únicamente de los libros de cocina o de las recetas en papel, porque podemos tenerlas reunidas en una misma plataforma. Podemos buscarlas, guardarlas, organizarlas y adaptarlas a nuestros gustos. Esto nos permite trabajar con las recetas de una forma más flexible y crear nuestra propia colección.
+
+![Receta digital de Cookidoo](imagenes/receta-cookidoo.avif)
+
+*Figura 4. Ejemplo de receta disponible en Cookidoo. Fuente: Cookidoo.*
 
 Por eso, Thermomix y Cookidoo me parecen un buen ejemplo de cómo el software puede transformar una actividad cotidiana. La tecnología no sustituye el hecho de cocinar, pero sí cambia la manera en que consultamos las recetas, seguimos las instrucciones y organizamos todo el proceso.
 
