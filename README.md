@@ -83,7 +83,6 @@ IKEA Kreativ y Thermomix son otros dos ejemplos de cómo ocurre esto en la actua
 | **Qué podemos hacer** | Probar muebles y distribuciones en una habitación. | Seguir recetas paso a paso y organizar nuestras preparaciones. |
 | **Qué aporta el software** | Permite modificar y visualizar espacios. | Conecta la información de las recetas con el proceso de cocinar. |
 
-> Las ideas de Manovich siguen estando presentes en muchas de las herramientas que utilizamos hoy en día. La hibridación nos ayuda a entender cómo la tecnología transforma los medios y cambia nuestra forma de interactuar con ellos.
 ---
 
 ## Bibliografía y recursos
