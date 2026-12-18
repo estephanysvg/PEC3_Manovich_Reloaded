@@ -68,6 +68,8 @@ Por todo ello, considero que IKEA Kreativ es un buen ejemplo de hibridación. Co
 
 Cocinar es una actividad que normalmente aprendemos a través de recetas o de otras personas. De forma tradicional para preparar un plato tenemos que leer instrucciones, calcular cantidades y controlar tiempos de cocción. Con Thermomix esta forma de cocinar ha cambiado. Ahora se pueden consultar esas recetas de forma digital y seguirlas mediante la pantalla de la Thermomix. 
 
+![Cocina guiada de Thermomix](imagenes/thermomix-cocina-guiada.jpeg)
+
 Cookidoo es la plataforma oficial de recetas de Thermomix. Permite buscar platos, guardar recetas, organizar menús y preparar listas de la compra. Además, juntas, podemos utilizar la función de cocina guiada. La pantalla muestra los pasos de la receta y nos indica qué tenemos que hacer en cada momento. También aparecen datos como el tiempo, la temperatura y la velocidad. También se pueden crear recetas propias y modificar recetas de otros, aunque se queden guardadas en tus propias recetas.
 
 Lo interesante de este ejemplo es que no se trata solamente de tener recetas en una pantalla. Se combinan varias cosas que antes utilizábamos de forma separada: las recetas, las instrucciones, los electrodomésticos, cortar alimentos, los controles para ajustar el tiempo y la temperatura. Todo funciona de manera conectada para ayudarnos durante la preparación.
