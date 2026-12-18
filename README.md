@@ -15,7 +15,7 @@
 
 ---
 
-### Planteamiento
+## Planteamiento
 
 En *El software toma el mando*, Lev Manovich explica cómo el desarrollo de software ha cambiado nuestra forma de relacionarnos con los medios. Hoy en día, los ordenadores permiten combinar diferentes formatos y herramientas, creando nuevas posibilidades. De aquí surge el concepto de **hibridación**, que consiste en mezclar distintos medios y técnicas para conseguir nuevas experiencias y formas de interacción.
 
