@@ -93,3 +93,6 @@ IKEA Kreativ y Thermomix son otros dos ejemplos de cómo ocurre esto en la actua
 - Vorwerk. (s. f.). [Cookidoo: preguntas frecuentes sobre la plataforma oficial de recetas Thermomix]().
 - Cookidoo. (s. f.). [Plataforma digital de recetas](https://cookidoo.es/foundation/es-ES/explore).
 
+## Licencia
+
+Material Creative Commons desarrollado bajo licencia CC BY-SA 4.0.
