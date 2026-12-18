@@ -1,16 +1,19 @@
 # PEC3: Visionando el futuro con las gafas de Manovich
 
-Autor: Orly-Estephany Vázquez Sierra
+**Autor:** Orly-Estephany Vázquez Sierra
+**Fecha:** 10/12/2026
 
-Fecha: 10/12/2026
+---
 
 ### Planteamiento
 
-En El Software toma el mando, Lev Manovich explica cómo el desarrollo de software ha cambiado nuestra forma de relacionarnos con los medios. Hoy en día, los ordenadores permiten combinar diferentes formatos y herramientas, creando nuevas posibilidades. De aquí surge el concepto de la hibridación, que consiste en mezclar distintos medios y técnicas para conseguir nuevas experiencias y formas de interacción.
+En *El software toma el mando*, Lev Manovich explica cómo el desarrollo de software ha cambiado nuestra forma de relacionarnos con los medios. Hoy en día, los ordenadores permiten combinar diferentes formatos y herramientas, creando nuevas posibilidades. De aquí surge el concepto de **hibridación**, que consiste en mezclar distintos medios y técnicas para conseguir nuevas experiencias y formas de interacción.
 
-Para este trabajo he elegido dos casos que me parecen buenos ejemplos para entender las ideas de Manovich, ya que muestran cómo el software está cambiando actividades que llevamos haciendo durante años y nos ofrece nuevas formas de realizarlas.
+Para este trabajo he elegido dos casos diferentes que me parecen buenos ejemplos para entender **las ideas de Manovich**. A través de ellos quiero observar cómo el software ha ido más allá de ser una simple herramienta y ha cambiado la manera en que utilizamos y combinamos diferentes medios. Aunque IKEA Kreativ y Thermomix tienen funciones muy distintas, ambos permiten ver cómo la tecnología puede unir elementos que antes funcionaban por separado y crear nuevas experiencias.
 
-### Caso 1: IKEA Kreativ
+---
+
+## Caso 1: IKEA Kreativ
 
 Cuando queremos comprar un mueble, muchas veces cuesta imaginarse cómo quedaría en casa.
 Podemos mirar fotos, medir el espacio o intentar hacerse una idea de la distribución, pero el resultado siempre es algo incierto. Con IKEA Kreativ podemos probar distintas opciones directamente sobre una imagen de nuestra habitación, añadiendo muebles virtuales y cambiándolos de sitio para ver cómo encajan. Así nos hacemos una idea más realista de cómo quedaría antes de comprar nada.
@@ -23,15 +26,45 @@ También se relaciona con el capítulo 4, que trata sobre el funcionamiento del 
 
 Por otro lado, el capítulo 5 
 
-### Caso 2: Thermomix
+---
+
+## Caso 2: Thermomix
 
 Cocinar es una actividad que normalmente aprendemos a través de recetas o de otras personas. De forma tradicional para preparar un plato tenemos que leer instrucciones, calcular cantidades y controlar tiempos de cocción. Con Thermomix esta forma de cocinar ha cambiado. Ahora se pueden consultar esas recetas de forma digital y seguirlas mediante la pantalla de la Thermomix. 
 
-Cookidoo es la plataforma oficial de recetas de Thermomix. Permite buscar platos, guardar recetas, organizar menús y preparar listas de la compra. Además, juntos, podemos utilizar la función de cocina guiada. La pantalla muestra los pasos de la receta, tiempo, temperatura y más datos, en cada paso. También se pueden crear recetas propias y modificar recetas de otros, aunque se queden guardadas en tus propias recetas.
+Cookidoo es la plataforma oficial de recetas de Thermomix. Permite buscar platos, guardar recetas, organizar menús y preparar listas de la compra. Además, juntas, podemos utilizar la función de cocina guiada. La pantalla muestra los pasos de la receta, tiempo, temperatura y más datos, en cada paso. También se pueden crear recetas propias y modificar recetas de otros, aunque se queden guardadas en tus propias recetas.
 
-Lo interesante de este ejemplo es que no se trata solamente de tener recetas en una pantalla. Se combinanvarios elementos que antes utilizabamos por separado: las recetas, las intrucciones, electrodomésticos, la acción de cocinar...Mejorar ejemplos. Todo funciona de manera conectada para ayudarnos durante la preparación.
+Lo interesante de este ejemplo es que no se trata solamente de tener recetas en una pantalla. Se combinan varias cosas que antes utilizábamos de forma separada: las recetas, las intrucciones, los electrodomésticos, cortar alimentos, los controles para ajustar el tiempo y la temperatura. Todo funciona de manera conectada para ayudarnos durante la preparación.
 
 Esta idea se relaciona con el capítulo 3 de El software toma el mando. Manovich explica que la hibridacióna más allá de reunir diferentes medios (te has repetido con el otro caso). En este caso, la receta digital y el funcionamiento de Thermomix se integran para crear una forma distinta de cocinar. No tenemos que estar consultando una receta a papel por ejemplo, porque las instrucciones aparecen en el propio aparato y nos van indicando qué hacer y qué hace.
 
-Respecto al capítulo 4, donde habla sobre cómo funcioa el software a traves de estructuras de daos e intrucciones y parámetros. Cocinando con Thermomix encontramos pasos ordenados y valores que ayudan a controlar la preparacción
+Respecto al capítulo 4, donde habla sobre cómo funciona el software a través de estructuras de datos e intrucciones y parámetros. Cocinando con Thermomix encontramos pasos ordenados y valores que ayudan a controlar la preparacción.
+
+Sobre el capítulo 5. Una receta se combina con herramientas digitales que permiten buscar, guardar, organizar y modificar la información. Ya no dependemos únicamnete de un libro de cocina. Podemos tener muchas recetas en una misma plataforma. Además de crear nuestras propias recetas, estas se pueden guardar para volver a utilizarlas.
+
+Por eso, Thermimix me parece buen ejemplo de hibridación porque combina la cocina tradicional con el software, las recetas digitales y la interacción con un electrodoméstico. La receta deja de  ser solamente un texto que leemos y se convierte en una guía que nos acompaña mientras cocinamos.
+
+---
+
+## Conclusión
+
+Después de analizar los dos ejemplos, podemos ver que la hibridación está presente en muchos ámbitos, desde el diseño y la cocina hasta medios audiovisuales y herramientas digitales. No se trata de algo nuevo, ya que Manovich también habla de ejemplos como **Google Earth**, que combina mapas, imágenes por satélite y gráficos 3D para crear una forma diferente de explorar el mundo. Esto demuestra que la tecnología puede unir medios que antes funcionaban por separado.
+
+IKEA Kreativ y Thermomix son otros dos ejemplos de cómo ocurre esto en la actualidad. Aunque tienen funciones muy distintas, ambos muestran cómo el software puede combinar diferentes elementos y cambiar la forma en que realizamos determinadas actividades.
+
+| | **IKEA Kreativ** | **Thermomix y Cookidoo** |
+|---|---|---|
+| **Medios que combina** | Fotografía, modelos 3D y diseño. | Recetas, instrucciones digitales y controles del electrodoméstico. |
+| **Qué podemos hacer** | Probar muebles y distribuciones en una habitación. | Seguir recetas paso a paso y organizar nuestras preparaciones. |
+| **Qué aporta el software** | Permite modificar y visualizar espacios. | Conecta la información de las recetas con el proceso de cocinar. |
+
+> Las ideas de Manovich siguen estando presentes en muchas de las herramientas que utilizamos hoy en día. La hibridación nos ayuda a entender cómo la tecnología transforma los medios y cambia nuestra forma de interactuar con ellos.
+---
+
+## Bibliografía y recursos
+
+- Manovich, L. (2013). *El software toma el mando*.
+- IKEA. (s. f.). [¿Qué es y cómo funciona IKEA Kreativ?](https://www.ikea.com/es/es/customer-service/knowledge/articles/cdec354g-edc2-4gf9-gcb3-c90bb9g761b7.html).
+- Vorwerk. (s. f.). [Cookidoo: preguntas frecuentes sobre la plataforma oficial de recetas Thermomix]().
+- Cookidoo. (s. f.). [Plataforma digital de recetas](https://cookidoo.es/foundation/es-ES/explore).
 
